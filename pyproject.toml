@@ -1,0 +1,41 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibe-atlas"
+version = "0.1.0"
+description = "Local-first semantic discovery over movie descriptions"
+requires-python = ">=3.10"
+license = "MIT"
+
+dependencies = [
+    "numpy>=1.26,<3",
+    "pandas>=2.1,<4",
+    "datasets>=2.18,<5",
+    "sentence-transformers>=3.0,<6",
+    "pyarrow>=15,<25",
+    "typer>=0.12,<1",
+    "rich>=13.7,<15",
+    "lingua-language-detector>=2.0,<3",
+    "umap-learn>=0.6,<1",
+    "plotly>=6,<8",
+    "scikit-learn>=1.5,<2"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<10",
+    "ruff>=0.5,<1"
+]
+
+[project.scripts]
+vibe-atlas = "vibe_atlas.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

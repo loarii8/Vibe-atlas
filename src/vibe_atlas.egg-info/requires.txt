@@ -1,0 +1,15 @@
+numpy<3,>=1.26
+pandas<4,>=2.1
+datasets<5,>=2.18
+sentence-transformers<6,>=3.0
+pyarrow<25,>=15
+typer<1,>=0.12
+rich<15,>=13.7
+lingua-language-detector<3,>=2.0
+umap-learn<1,>=0.6
+plotly<8,>=6
+scikit-learn<2,>=1.5
+
+[dev]
+pytest<10,>=8
+ruff<1,>=0.5

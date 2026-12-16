@@ -1,0 +1,11 @@
+{
+  "model_id": "BAAI/bge-small-en-v1.5",
+  "dataset_fingerprint": "daf6fbe866804ed3c7cccbf1315c1cbb78c1113cb60830de517e4dc29b89d464",
+  "item_count": 4669,
+  "n_clusters": 12,
+  "random_seed": 42,
+  "dimensions": 2,
+  "reducer": "UMAP",
+  "clustering": "KMeans",
+  "labeling": "TF-IDF"
+}

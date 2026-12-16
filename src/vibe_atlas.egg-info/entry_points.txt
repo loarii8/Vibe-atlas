@@ -1,0 +1,2 @@
+[console_scripts]
+vibe-atlas = vibe_atlas.cli:app
